@@ -1,0 +1,42 @@
+{
+  "name": "phoenix-viability-app",
+  "version": "1.0.0",
+  "description": "A web application that analyzes economic, salary, demand, and hiring data based on specific CIP and/or SOC codes for the Greater Phoenix Area.",
+  "main": "backend/src/server.ts",
+  "scripts": {
+    "start": "node backend/src/server.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "dotenv": "^8.2.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-jest": "^26.1.0",
+    "jest": "^26.6.0",
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.14.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/phoenix-viability-app.git"
+  },
+  "keywords": [
+    "economic",
+    "analysis",
+    "viability",
+    "CIP",
+    "SOC",
+    "Phoenix"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/phoenix-viability-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/phoenix-viability-app#readme"
+}

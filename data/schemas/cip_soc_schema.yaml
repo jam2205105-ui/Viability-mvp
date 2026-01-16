@@ -1,0 +1,49 @@
+type: object
+properties:
+  cip_code:
+    type: string
+    description: The Classification of Instructional Programs (CIP) code.
+  soc_code:
+    type: string
+    description: The Standard Occupational Classification (SOC) code.
+  title:
+    type: string
+    description: The title associated with the CIP or SOC code.
+  description:
+    type: string
+    description: A detailed description of the CIP or SOC code.
+  demand:
+    type: object
+    properties:
+      current_demand:
+        type: integer
+        description: The current demand for jobs associated with the SOC code.
+      projected_demand:
+        type: integer
+        description: The projected demand for jobs associated with the SOC code over the next few years.
+  salary:
+    type: object
+    properties:
+      median_salary:
+        type: number
+        description: The median salary for jobs associated with the SOC code.
+      salary_range:
+        type: object
+        properties:
+          low:
+            type: number
+            description: The lower end of the salary range.
+          high:
+            type: number
+            description: The upper end of the salary range.
+  hiring_trends:
+    type: array
+    items:
+      type: object
+      properties:
+        year:
+          type: integer
+          description: The year of the hiring trend data.
+        number_of_hires:
+          type: integer
+          description: The number of hires in that year for the SOC code.
